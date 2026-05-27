@@ -1,0 +1,8 @@
+{
+  "plugins": [
+    {
+      "name": "5568Repro",
+      "url": "http://localhost:9989/dist/jbrowse-plugin-5568-repro.iife.js"
+    }
+  ]
+}
